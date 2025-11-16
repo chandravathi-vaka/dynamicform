@@ -1,0 +1,103 @@
+{
+  "title": "Customer Satisfaction Survey",
+  "fields": [
+    {
+      "label": "Full Name",
+      "type": "text",
+      "name": "fullName",
+      "required": true,
+      "placeholder": "Enter your full name"
+    },
+    {
+      "label": "Email Address",
+      "type": "text",
+      "name": "email",
+      "required": true,
+      "placeholder": "Enter your email",
+      "validation": [
+        {
+          "key": "pattern",
+          "pattern": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+          "message": "Please enter a valid email address"
+        }
+      ]
+    },
+    {
+      "label": "Purchase Date",
+      "type": "date",
+      "name": "purchaseDate",
+      "required": true
+    },
+    {
+      "label": "Product Category",
+      "type": "dropdown",
+      "name": "productCategory",
+      "required": true,
+      "options": [
+        "Electronics",
+        "Clothing",
+        "Home & Garden",
+        "Sports",
+        "Books"
+      ]
+    },
+    {
+      "label": "Overall Satisfaction",
+      "type": "dropdown",
+      "name": "satisfaction",
+      "required": true,
+      "options": [
+        "Very Satisfied",
+        "Satisfied",
+        "Neutral",
+        "Dissatisfied",
+        "Very Dissatisfied"
+      ]
+    },
+    {
+      "label": "What aspects did you like? (Select all that apply)",
+      "type": "multiselect",
+      "name": "likedAspects",
+      "required": false,
+      "options": [
+        "Quality",
+        "Price",
+        "Delivery",
+        "Customer Service",
+        "Packaging"
+      ]
+    },
+    {
+      "label": "Areas for Improvement",
+      "type": "multiselect",
+      "name": "improvements",
+      "required": false,
+      "options": [
+        "Product Quality",
+        "Pricing",
+        "Delivery Speed",
+        "Customer Support",
+        "Website UI"
+      ]
+    },
+    {
+      "label": "Additional Comments",
+      "type": "textarea",
+      "name": "comments",
+      "required": false,
+      "placeholder": "Please share any additional feedback"
+    },
+    {
+      "label": "Would you recommend us to others?",
+      "type": "checkbox",
+      "name": "recommend",
+      "required": false
+    },
+    {
+      "label": "Subscribe to our newsletter",
+      "type": "checkbox",
+      "name": "newsletter",
+      "required": false
+    }
+  ]
+}

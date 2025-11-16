@@ -1,0 +1,14 @@
+@let fd = formData();
+@if(isLoading()) {
+<div class="loading-container w-full h-full flex justify-center items-center">
+  <mat-spinner></mat-spinner>
+</div>
+} @else if(fd) {
+<div class="flex font-bold justify-center">
+  @for (btn of buttons(); track $index) {
+  <button matButton="text" color="accent" type="button" [disabled]="path() === btn.path"
+    (click)="formItemClickHandler(btn)" class="mr-4">{{btn.label}}</button>
+  }
+</div>
+<app-dynamic-form [formData]="fd"></app-dynamic-form>
+}

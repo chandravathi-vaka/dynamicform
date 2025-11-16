@@ -1,0 +1,12 @@
+<mat-toolbar color="accent" class="justify-center">
+    <h1>{{title()}}</h1>
+</mat-toolbar>
+
+<form [formGroup]="form" (ngSubmit)="formSubmit()" class="w-full lg:w-xl flex flex-col py-4 m-auto">
+    @for (field of fields(); track $index) {
+    <app-dynamic-field [field]="field" [ctrl]="form.controls[field.name]"></app-dynamic-field>
+    }
+    <div class="flex justify-center">
+    <button matButton="filled" color="accent" type="submit">Submit</button>
+    </div>
+</form>
